@@ -8,7 +8,7 @@ Windows and Android. Try it at **[polishot.cam](https://polishot.cam)**.
 
 ## Why I made it
 
-Every time I shared a screenshot, I did the same things by hand: crop it, add some padding so it doesn't look cramped, and blur my email or an API key before posting. The tools that do this well are Mac-only, or upload your screenshots to a server. I wanted one that's fast, works on Windows and Android, and never sends my screenshots anywhere.
+just wanted a cool way to post on LinkedIn and X
 
 ## What it does
 you have to click ctrl+shift+2 and it's shows a snapping tool , when you select the required part , it opens the image automatically in the polishot editer and from there you can add a baground from the templates or your own image as baground, control the shadow,padding . layouts etc
