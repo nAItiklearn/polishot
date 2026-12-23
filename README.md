@@ -39,5 +39,5 @@ For Android, open `apps/android` in Android Studio. More detail on the layout, t
 
 [docs/UNVERIFIED.md](docs/UNVERIFIED.md) lists what hasn't been tested on real hardware yet.
 
-A paid Pro version is planned but on hold for now, so everything is free.
+will bring more updates and features soon !!
 
