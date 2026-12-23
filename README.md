@@ -1,8 +1,8 @@
 # Polishot
 
-**Polished screenshots, private by default.** Take a screenshot and Polishot frames it. It also hides anything sensitive, and gets it ready to share in about two seconds.EVERYTHING OFFLINE!! no signup thingy.
+take a screenshot from polishot snipping tool , it will automatically take you to the editer and you can add frames , hide sensitive data and more!! no signup required , stays totally local
 
-Windows and Android. Try it at **[polishot.cam](https://polishot.cam)**.
+Windows and Android. Try it - **[polishot.cam](https://polishot.cam)**.
 
 ![A raw screenshot next to the same screenshot after Polishot: framed, padded, with a soft background](apps/web/public/shots/hero-after.webp)
 
@@ -13,11 +13,7 @@ just wanted a cool way to post on LinkedIn and X
 ## What it does
 you have to click ctrl+shift+2 and it's shows a snapping tool , when you select the required part , it opens the image automatically in the polishot editer and from there you can add a baground from the templates or your own image as baground, control the shadow,padding . layouts etc
 
-## Get it
-
-Download for Windows or Android from **[polishot.cam/download](https://polishot.cam/download)**. It's free with every feature.
-
-The Windows installer isn't code-signed yet, so SmartScreen will warn you. Click **More info**, then **Run anyway**.
+**The Windows installer isn't code-signed yet, so SmartScreen will warn you. Click **More info**, then **Run anyway**.**
 
 ## AI USAGE 
 it's made with claude code fully, the code is not read completely by a human so use on your own risk, tho i use it daily and it works well.
@@ -28,7 +24,7 @@ You need Node 24, pnpm 12 and Rust (stable).
 
 ```bash
 pnpm install
-pnpm dev:web         http://localhost:3000
+pnpm dev:web        # http://localhost:3000
 pnpm dev:desktop    # the Windows app (needs the MSVC build tools)
 pnpm test           # unit tests
 ```
