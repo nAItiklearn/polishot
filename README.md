@@ -4,7 +4,8 @@ take a screenshot from polishot snipping tool , it will automatically take you t
 
 Windows and Android. Try it - **[polishot.cam](https://polishot.cam)**.
 
-![A raw screenshot next to the same screenshot after Polishot: framed, padded, with a soft background](apps/web/public/shots/hero-after.webp)
+<img width="2084" height="1094" alt="image" src="https://github.com/user-attachments/assets/03a2a6de-59be-473d-961a-240875438f63" />
+
 
 ## Why I made it
 
