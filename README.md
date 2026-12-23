@@ -14,6 +14,10 @@ just wanted a cool way to post on LinkedIn and X
 ## What it does
 you have to click ctrl+shift+2 and it's shows a snapping tool , when you select the required part , it opens the image automatically in the polishot editer and from there you can add a baground from the templates or your own image as baground, control the shadow,padding . layouts etc
 
+## editer preview 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/dbf23db4-a24e-43ed-a514-19174961a324" />
+
+
 **The Windows installer isn't code-signed yet, so SmartScreen will warn you. Click **More info**, then **Run anyway**.**
 
 ## AI USAGE 
