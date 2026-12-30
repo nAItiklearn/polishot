@@ -15,7 +15,7 @@ discovery = ["dep:mdns-sd"]
 p256 = { version = "=0.14.0", default-features = false, features = ["ecdh", "std"] }
 hkdf = "=0.13.0"
 hmac = "=0.13.0"
-sha2 = "=0.11.1"
+sha2 = "=0.11.3"
 aes-gcm = { version = "=0.11.1", default-features = false, features = ["aes", "alloc", "zeroize"] }
 subtle = "=2.6.1"
 zeroize = "=1.9.1"
