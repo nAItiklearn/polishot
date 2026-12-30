@@ -11,6 +11,6 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "@noble/ed25519": "3.2.0"
+    "@noble/ed25519": "3.3.0"
   }
 }
